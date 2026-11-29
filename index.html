@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mounirou &amp; Fatou Kiné</title>
+<meta name="description" content="Mounirou &amp; Fatou Kiné vous invitent à célébrer leur mariage, les 12 et 13 décembre 2026.">
+<meta name="theme-color" content="#B97D3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mounirou &amp; Fatou Kiné">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://mounirou-et-fatou-kine.pages.dev/">
+<meta property="og:title" content="Mounirou &amp; Fatou Kiné · Invitation au mariage">
+<meta property="og:description" content="Samedi 12 déc. : l'union à la mosquée de Fahu. Dimanche 13 déc. : le yéndu à Randoulène Nord, dès 12 h, incha'Allah. Touchez « Ouvrir » pour découvrir l'invitation.">
+<meta property="og:image" content="https://mounirou-et-fatou-kine.pages.dev/assets/partage.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta property="og:image:alt" content="Invitation au mariage de Mounirou et Fatou Kiné, les 12 et 13 décembre 2026">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'%3E%3Cpath fill='%23B97D3E' d='M50 88C22 66 4 50 4 30 4 14 16 4 30 4c10 0 17 6 20 13 3-7 10-13 20-13 14 0 26 10 26 26 0 20-18 36-46 58z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:wght@500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Viaoda+Libre&display=swap" rel="stylesheet">
+<style>
+/* VOICE: faire-part classique, doux et solennel, pour une union à la mosquée.
+   IDEA: un carton ivoire à cadre doré qu'on ouvre depuis une carte posée sur fond caramel.
+   PICTURE: cadre doré fleuri autour des prénoms, galerie en éventail, colonnes, calendrier encadré.
+   COLOUR and TYPE: ivoire dominant, caramel en soutien, vert olive en accent ; Viaoda Libre, Libre Baskerville, Alex Brush.
+   LAYOUT: une colonne centrée de 420px, fond damassé très discret, ornements dorés en marge. */
+:root{color-scheme:light;
+  --ivoire:#FAF6F0;--caramel:#B97D3E;--caramel-f:#9C652E;--olive:#8D8F58;--or:#CDAE79;--blanc:#FFFDF9;--bord:#E8D6BB;
+  --damasse:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='220' viewBox='0 0 180 220'%3E%3Cg fill='none' stroke='%23F4EEE4' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M90 24C112 46 124 70 115 94C108 112 95 116 90 134C85 116 72 112 65 94C56 70 68 46 90 24Z'/%3E%3Cpath d='M90 50C100 62 104 78 98 90M90 50C80 62 76 78 82 90'/%3E%3Cpath d='M90 134C104 148 124 150 138 140C126 160 104 162 90 178C76 162 54 160 42 140C56 150 76 148 90 134Z'/%3E%3Cpath d='M0 110C16 100 30 106 34 120C38 134 24 146 12 138M180 110C164 100 150 106 146 120C142 134 156 146 168 138'/%3E%3Cpath d='M0 0C12 16 12 30 0 42M180 0C168 16 168 30 180 42M0 220C12 204 12 190 0 178M180 220C168 204 168 190 180 178'/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--damasse) center top/180px 220px,var(--ivoire);color:var(--caramel);font:15px/1.75 "Libre Baskerville",Baskerville,"Times New Roman",serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.ferme{overflow:hidden}
+main{position:relative;overflow:hidden}
+.sec{position:relative;padding:34px 18px}
+.col{position:relative;max-width:420px;margin:0 auto;text-align:center}
+.titre{margin:0;font:700 20px/1.35 "Times New Roman","Libre Baskerville",serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--caramel);text-wrap:balance}
+.label{margin:0;font-size:12px;font-weight:400;letter-spacing:2.4px;text-transform:uppercase;color:var(--olive)}
+.et{font-family:"Alex Brush",cursive;font-weight:400}
+.deco{position:absolute;pointer-events:none;mix-blend-mode:multiply}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}
+.reveal.vu{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 26px;border:0;border-radius:999px;cursor:pointer;
+  font:700 14px/1 "Times New Roman","Libre Baskerville",serif;letter-spacing:.04em;color:var(--blanc);background:var(--caramel);box-shadow:0 6px 14px rgba(150,95,40,.25);transition:background .2s,transform .2s}
+.btn:hover{background:var(--caramel-f)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--caramel);outline-offset:3px}
+
+/* ---------- Son ---------- */
+.btn-son{position:fixed;z-index:40;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+  background:var(--blanc);color:var(--caramel);border:1px solid var(--bord);box-shadow:0 8px 20px rgba(120,75,30,.22)}
+.btn-son[hidden]{display:none}
+.btn-son svg{width:22px;height:22px}
+.btn-son .onde{transition:opacity .3s}
+.btn-son[aria-pressed="false"] .onde{opacity:0}
+
+/* ---------- Ouverture ---------- */
+.ouverture{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px 16px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='220' viewBox='0 0 180 220'%3E%3Cg fill='none' stroke='%23F7DDB8' stroke-opacity='.12' stroke-width='1.3'%3E%3Cpath d='M90 24C112 46 124 70 115 94C108 112 95 116 90 134C85 116 72 112 65 94C56 70 68 46 90 24Z'/%3E%3Cpath d='M90 134C104 148 124 150 138 140C126 160 104 162 90 178C76 162 54 160 42 140C56 150 76 148 90 134Z'/%3E%3Cpath d='M0 110C16 100 30 106 34 120C38 134 24 146 12 138M180 110C164 100 150 106 146 120C142 134 156 146 168 138'/%3E%3C/g%3E%3C/svg%3E") center/180px 220px,
+  radial-gradient(ellipse 120% 80% at 70% 100%,#D3A672 0%,transparent 60%),linear-gradient(160deg,#B98549 0%,#A26E37 50%,#B58550 100%);
+  transition:opacity 1s ease,visibility 0s linear 1s}
+.ouverture.ouvert{opacity:0;visibility:hidden}
+.carte{position:relative;width:min(100%,380px);padding:46px 26px 34px;background:var(--ivoire);border-radius:6px;text-align:center;overflow:hidden;
+  box-shadow:0 24px 50px rgba(60,35,10,.35);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.ouverture.ouvert .carte{transform:translateY(-20px) scale(1.04)}
+.carte .deco{width:130px}
+.carte .deco.a{top:-6px;left:-10px}.carte .deco.b{bottom:-6px;right:-10px;transform:rotate(180deg)}
+.carte > :not(.deco){position:relative}
+.sceau{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:var(--caramel);box-shadow:0 4px 10px rgba(150,95,40,.3)}
+.sceau svg{width:18px;height:17px;fill:var(--blanc)}
+.carte .n{display:block;font:400 30px/1.15 "Viaoda Libre",serif;color:var(--caramel)}
+.carte .et{display:block;font-size:20px;line-height:1;color:var(--olive)}
+.carte .d{margin:10px 0 0;font-size:14px;color:var(--olive)}
+.filet{display:flex;align-items:center;justify-content:center;gap:7px;margin:10px auto 12px;color:var(--or)}
+.filet::before,.filet::after{content:"";width:48px;height:1px;background:currentColor}
+.filet i{width:5px;height:5px;transform:rotate(45deg);background:currentColor}
+.carte p{margin:0 0 20px;font-size:13.5px;line-height:1.7;color:var(--olive)}
+.etincelles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.etincelles i{position:absolute;top:-10px;border-radius:50%;background:rgba(255,240,215,.65);animation:tombe linear infinite}
+@keyframes tombe{to{transform:translateY(110vh)}}
+
+/* ---------- Accueil ---------- */
+.histoire{margin:0;font:700 15px/1.4 "Cormorant Garamond",serif;letter-spacing:2.7px;text-transform:uppercase;color:var(--caramel)}
+.cadre{position:relative;width:min(84vw,340px);aspect-ratio:3/4;margin:22px auto 30px;display:grid;place-items:center}
+.cadre img{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;filter:saturate(.72) sepia(.12) brightness(1.03)}
+.cadre h1{position:relative;margin:0;font:400 clamp(27px,8vw,33px)/1.25 "Viaoda Libre",serif;text-transform:uppercase;color:var(--caramel)}
+.cadre h1 .et{display:block;font-size:20px;line-height:1.1;text-transform:none;color:var(--olive)}
+.verset{margin:22px 0 0}
+.annonce{margin:22px 0 0}
+.annonce,.verset{font-size:15px;line-height:1.75;color:var(--caramel)}
+
+/* ---------- Mariés ---------- */
+.maries .nom{margin:0;font:400 clamp(40px,11vw,48px)/1.1 "Viaoda Libre",serif;color:var(--olive)}
+.maries .label{margin:12px 0 0}
+.maries .et{display:block;font-size:34px;line-height:1;margin:18px 0 22px;color:var(--caramel)}
+.volute-cote{width:70px;height:220px}
+.volute-cote.g{left:-18px;top:10px}.volute-cote.d{right:-18px;top:10px;transform:scaleX(-1)}
+
+/* ---------- Galerie ---------- */
+.eventail{position:relative;height:clamp(330px,98vw,430px);margin-top:26px;perspective:1100px;touch-action:pan-y}
+.eventail figure{position:absolute;top:0;left:50%;width:min(66vw,270px);height:100%;margin:0;border-radius:16px;overflow:hidden;background:#EADCC6;
+  box-shadow:0 14px 30px rgba(70,45,20,.22);transform:translateX(-50%) scale(.7);opacity:0;transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .7s,filter .7s}
+.eventail img{width:100%;height:100%;object-fit:cover;display:block}
+.eventail figure.actif{transform:translateX(-50%) scale(1);opacity:1;z-index:3}
+.eventail figure.av{transform:translateX(-96%) scale(.84) rotateY(16deg);opacity:1;z-index:2;filter:brightness(.92)}
+.eventail figure.ap{transform:translateX(-4%) scale(.84) rotateY(-16deg);opacity:1;z-index:2;filter:brightness(.92)}
+.puces{display:flex;justify-content:center;gap:6px;margin-top:22px}
+.puces button{width:7px;height:7px;padding:0;border:0;border-radius:999px;background:#D9D5BD;cursor:pointer;transition:width .4s,background .4s}
+.puces button.actif{width:22px;background:var(--olive)}
+
+/* ---------- Info célébration ---------- */
+.colonne{width:58px;height:330px;top:20px}
+.colonne.g{left:-24px}.colonne.d{right:-24px;transform:scaleX(-1)}
+.lieu-a{margin:4px 0 0;font:700 15px/1.4 "Times New Roman","Libre Baskerville",serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--caramel)}
+.jour{margin-top:28px}
+.jour .quoi{margin:0 0 6px;font-family:"Alex Brush",cursive;font-size:30px;line-height:1.1;color:var(--olive)}
+.jour .heure{margin:0;font-size:19px;color:var(--olive)}
+.ligne{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto minmax(0,1fr);align-items:center;gap:14px;margin:10px 0 6px;color:var(--olive)}
+.ligne span{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.ligne span:first-child{text-align:right}.ligne span:last-child{text-align:left}
+.ligne i{width:1px;height:28px;background:var(--olive)}
+.ligne strong{font-size:30px;font-weight:400;line-height:1}
+.jour .annee{margin:0;font-size:19px;color:var(--olive)}
+.jour .ou{margin:8px 0 0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--caramel)}
+.calendrier{position:relative;max-width:330px;margin:34px auto 0;padding:26px 24px 22px}
+.calendrier .bord{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.calendrier h4{position:relative;margin:0 0 10px;padding-bottom:10px;border-bottom:1.5px solid var(--caramel);font:600 13px/1.2 ui-sans-serif,system-ui,sans-serif;letter-spacing:.025em;color:var(--olive)}
+.grille{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:6px;font:400 13px/1 ui-sans-serif,system-ui,sans-serif;color:var(--olive)}
+.grille b{font-weight:400;font-size:11px;padding-bottom:8px}
+.grille span{position:relative;display:grid;place-items:center;height:30px;isolation:isolate}
+.grille span.fete{color:var(--blanc);font-weight:700}
+.grille span.fete::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'%3E%3Cpath fill='%23B97D3E' d='M50 88C22 66 4 50 4 30 4 14 16 4 30 4c10 0 17 6 20 13 3-7 10-13 20-13 14 0 26 10 26 26 0 20-18 36-46 58z'/%3E%3C/svg%3E") center/26px no-repeat}
+.ajout{display:inline-block;margin-top:14px;font-size:14px;letter-spacing:.7px;color:var(--olive);text-decoration:underline;text-underline-offset:4px}
+.acanthe{display:block;width:min(64vw,250px);height:auto;margin:38px auto 0}
+
+/* ---------- Lieux ---------- */
+.lieux{list-style:none;margin:14px 0 0;padding:0}
+.lieux li{padding:12px 0;border-bottom:1px solid #EADFCC}
+.lieux li:last-child{border-bottom:0}
+.lieux small{display:block;font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:var(--caramel)}
+.lieux b{display:block;margin-top:2px;font:400 15px/1.5 "Times New Roman","Libre Baskerville",serif;letter-spacing:.06em;text-transform:uppercase;color:var(--olive)}
+
+/* ---------- Livre d'or ---------- */
+.formulaire{position:relative;margin-top:26px;padding:26px 18px 18px;border:1px solid var(--bord);border-radius:18px;background:rgba(250,246,240,.6)}
+.formulaire .deco{width:92px;top:-34px;left:-26px}
+form{display:grid;gap:14px;text-align:left}
+input,textarea{width:100%;font:15px/1.5 "Libre Baskerville",serif;color:var(--caramel);background:transparent;border:1px solid var(--bord);border-radius:10px;padding:10px 12px}
+input::placeholder,textarea::placeholder{color:#C9B49A}
+textarea{min-height:104px;resize:vertical}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.voeu-idee{width:32px;height:32px;border:0;border-radius:6px;background:#F0E7DA;color:var(--caramel);font-size:16px;cursor:pointer}
+.pot{position:absolute;left:-9999px}
+.message{min-height:1.2em;margin:0;text-align:center;font-size:13px;font-style:italic;color:var(--olive)}
+.voeux{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px;text-align:left}
+.voeux li{padding:14px 16px;border:1px solid var(--bord);border-radius:14px;background:rgba(250,246,240,.6)}
+.voeux .tete{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.voeux strong{font:700 14px/1.4 "Times New Roman","Libre Baskerville",serif;color:var(--caramel)}
+.voeux time{flex:none;font-size:11px;color:#C2A27A}
+.voeux p{margin:6px 0 0;font-size:13.5px;line-height:1.7;color:var(--caramel);white-space:pre-line;overflow-wrap:anywhere}
+.voeux .vide{text-align:center;font-style:italic;border:0;background:none;color:var(--olive)}
+
+/* ---------- Fin ---------- */
+.fin p{margin:0;font-size:14px;line-height:1.8}
+.fin .sign{margin-top:16px}
+.fin .deco{width:150px;bottom:-10px;left:-24px;transform:scaleY(-1);opacity:.9}
+.partage{display:inline-block;margin-top:22px;font-size:13px;color:var(--olive);text-decoration:underline;text-underline-offset:4px}
+@media(min-width:700px){.colonne{width:80px;height:420px}.volute-cote{width:90px;height:280px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="ferme">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-or" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7CFA0"/><stop offset=".5" stop-color="#CDAE79"/><stop offset="1" stop-color="#A9844E"/></linearGradient>
+    <linearGradient id="g-pierre" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9E2D6"/><stop offset=".45" stop-color="#FBF8F2"/><stop offset=".8" stop-color="#E3DACB"/><stop offset="1" stop-color="#D2C6B3"/></linearGradient>
+    <symbol id="coeur" viewBox="0 0 100 92"><path d="M50 88C22 66 4 50 4 30 4 14 16 4 30 4c10 0 17 6 20 13 3-7 10-13 20-13 14 0 26 10 26 26 0 20-18 36-46 58z"/></symbol>
+    <symbol id="volute-v" viewBox="0 0 70 220" overflow="visible">
+      <g fill="none" stroke="url(#g-or)" stroke-width="2" stroke-linecap="round">
+        <path d="M10 6C40 20 50 48 34 70C22 86 8 78 14 64C18 56 28 58 26 66"/>
+        <path d="M34 70C52 92 54 124 36 146C22 162 8 152 14 138C18 130 28 134 26 140"/>
+        <path d="M36 146C50 166 48 194 28 214"/>
+        <path d="M30 40C44 36 56 42 60 54M32 112C46 108 58 114 62 126M30 182C44 178 54 184 58 196"/>
+      </g>
+      <g fill="url(#g-or)"><circle cx="60" cy="54" r="2.4"/><circle cx="62" cy="126" r="2.4"/><circle cx="58" cy="196" r="2.4"/></g>
+    </symbol>
+    <symbol id="colonne" viewBox="0 0 58 330" overflow="visible">
+      <rect x="6" y="30" width="46" height="270" fill="url(#g-pierre)"/>
+      <g stroke="#D7CCBA" stroke-width="1.4"><path d="M14 34V296M22 34V296M30 34V296M38 34V296M46 34V296"/></g>
+      <path d="M0 16H58V30H0Z" fill="url(#g-pierre)"/><path d="M-4 8H62V16H-4Z" fill="#EFE8DC"/>
+      <path d="M4 16C4 26 -6 28 -6 20C-6 14 0 14 2 18M54 16C54 26 64 28 64 20C64 14 58 14 56 18" fill="none" stroke="#CFC2AE" stroke-width="2"/>
+      <path d="M2 300H56V312H2Z" fill="url(#g-pierre)"/><path d="M-4 312H62V326H-4Z" fill="#E9E1D3"/>
+    </symbol>
+    <symbol id="acanthe" viewBox="0 0 300 80" overflow="visible">
+      <g fill="none" stroke="url(#g-or)" stroke-width="2.2" stroke-linecap="round">
+        <path d="M150 58C130 58 116 44 96 44C78 44 70 58 82 64C92 69 100 58 92 52"/>
+        <path d="M96 44C72 44 50 66 26 62C12 60 8 48 16 43C23 39 30 45 25 50"/>
+        <path d="M150 58C170 58 184 44 204 44C222 44 230 58 218 64C208 69 200 58 208 52"/>
+        <path d="M204 44C228 44 250 66 274 62C288 60 292 48 284 43C277 39 270 45 275 50"/>
+        <path d="M126 50C118 30 98 20 80 26M174 50C182 30 202 20 220 26"/>
+        <path d="M150 60C140 46 140 30 150 16C160 30 160 46 150 60Z"/>
+        <path d="M150 20C146 10 152 4 150 0"/>
+        <path d="M60 58C46 70 30 72 16 70M240 58C254 70 270 72 284 70"/>
+      </g>
+      <g fill="url(#g-or)"><circle cx="150" cy="68" r="3.4"/><circle cx="80" cy="26" r="2.4"/><circle cx="220" cy="26" r="2.4"/></g>
+    </symbol>
+    <symbol id="coin-cal" viewBox="0 0 48 48" overflow="visible">
+      <g fill="none" stroke="url(#g-or)" stroke-width="2" stroke-linecap="round">
+        <path d="M6 44C6 22 22 6 44 6"/><path d="M6 26C14 26 18 20 16 14C14 9 8 10 9 15"/><path d="M26 6C26 14 20 18 14 16C9 14 10 8 15 9"/>
+        <path d="M2 34C-4 34 -6 26 0 24M34 2C34 -4 26 -6 24 0"/>
+      </g>
+      <circle cx="12" cy="12" r="2.4" fill="url(#g-or)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="ouverture" id="ouverture">
+  <div class="etincelles" id="etincelles"></div>
+  <div class="carte">
+    <img class="deco a" src="assets/fleurs.jpg" alt="">
+    <img class="deco b" src="assets/fleurs.jpg" alt="">
+    <div class="sceau"><svg viewBox="0 0 100 92" aria-hidden="true"><use href="#coeur"/></svg></div>
+    <span class="n">Mounirou</span>
+    <span class="et">&amp;</span>
+    <span class="n">Fatou Kiné</span>
+    <p class="d">12 &amp; 13 décembre 2026</p>
+    <div class="filet" aria-hidden="true"><i></i></div>
+    <p>Vous êtes chaleureusement invités à célébrer avec nous ces jours si précieux.</p>
+    <button class="btn" id="ouvrir" type="button">Ouvrir</button>
+  </div>
+</div>
+
+<main>
+  <section class="sec accueil" style="padding-top:44px">
+    <img class="deco" src="assets/fleurs.jpg" alt="" style="width:150px;top:-20px;right:-34px;transform:scaleX(-1)">
+    <img class="deco" src="assets/fleurs.jpg" alt="" style="width:120px;top:560px;left:-40px">
+    <div class="col">
+      <p class="histoire">Une histoire commence…</p>
+      <div class="cadre">
+        <img src="assets/cadre.jpg" alt="">
+        <h1>Mounirou<span class="et">&amp;</span>Fatou Kiné</h1>
+      </div>
+      <h2 class="titre">Le premier jour du reste de nos vies…</h2>
+      <p class="verset reveal">« Et Nous vous avons créés en couples. »<br>Sourate An-Naba, 78:8</p>
+      <p class="annonce reveal">Avec la grâce d'Allah et dans la joie de nos deux familles, nous avons le bonheur de vous annoncer notre mariage. Deux cœurs qui se trouvent, deux familles qui s'unissent, et un même chemin qui commence, incha'Allah, sous le signe de l'amour, de la miséricorde et de la baraka. 🤍</p>
+    </div>
+  </section>
+
+  <section class="sec maries" aria-label="Les mariés">
+    <svg class="deco volute-cote g" viewBox="0 0 70 220" aria-hidden="true"><use href="#volute-v"/></svg>
+    <svg class="deco volute-cote d" viewBox="0 0 70 220" aria-hidden="true"><use href="#volute-v"/></svg>
+    <div class="col reveal">
+      <p class="nom">Mounirou</p>
+      <p class="label">Marié</p>
+      <span class="et" aria-hidden="true">&amp;</span>
+      <p class="nom">Fatou Kiné</p>
+      <p class="label">Mariée</p>
+    </div>
+  </section>
+
+  <section class="sec galerie" aria-labelledby="t-gal">
+    <div class="col reveal">
+      <h2 class="titre" id="t-gal">Galerie photo</h2>
+      <div class="eventail" id="eventail">
+        <figure><img src="assets/g1.jpg" alt="Alliances dans un écrin"></figure>
+        <figure><img src="assets/g2.jpg" alt="Mains des mariés enlacées"></figure>
+        <figure><img src="assets/g3.jpg" alt="Bouquet de roses ivoire"></figure>
+      </div>
+      <div class="puces" id="puces"></div>
+    </div>
+  </section>
+
+  <section class="sec celebration" aria-labelledby="t-cel">
+    <svg class="deco colonne g" viewBox="0 0 58 330" aria-hidden="true"><use href="#colonne"/></svg>
+    <svg class="deco colonne d" viewBox="0 0 58 330" aria-hidden="true"><use href="#colonne"/></svg>
+    <div class="col reveal">
+      <h2 class="titre" id="t-cel">Info célébration</h2>
+      <p class="lieu-a">Les festivités auront lieu :</p>
+      <div class="jour">
+        <p class="quoi">L'union</p>
+        <div class="ligne"><span>Samedi</span><i></i><strong>12</strong><i></i><span>Décembre</span></div>
+        <p class="annee">2026</p>
+        <p class="ou">Mosquée de Fahu</p>
+      </div>
+      <div class="jour">
+        <p class="quoi">Le yéndu</p>
+        <p class="heure">12:00</p>
+        <div class="ligne"><span>Dimanche</span><i></i><strong>13</strong><i></i><span>Décembre</span></div>
+        <p class="annee">2026</p>
+        <p class="ou">Randoulène Nord</p>
+      </div>
+      <div class="calendrier">
+        <svg class="bord" viewBox="0 0 330 360" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="url(#g-or)" stroke-width="2" vector-effect="non-scaling-stroke"><rect x="8" y="8" width="314" height="344"/></g><g fill="none" stroke="url(#g-or)" stroke-width="1" vector-effect="non-scaling-stroke"><rect x="14" y="14" width="302" height="332"/></g></svg>
+        <svg class="deco" viewBox="0 0 48 48" aria-hidden="true" style="width:44px;height:44px;top:-8px;left:-8px"><use href="#coin-cal"/></svg>
+        <svg class="deco" viewBox="0 0 48 48" aria-hidden="true" style="width:44px;height:44px;top:-8px;right:-8px;transform:scaleX(-1)"><use href="#coin-cal"/></svg>
+        <svg class="deco" viewBox="0 0 48 48" aria-hidden="true" style="width:44px;height:44px;bottom:-8px;left:-8px;transform:scaleY(-1)"><use href="#coin-cal"/></svg>
+        <svg class="deco" viewBox="0 0 48 48" aria-hidden="true" style="width:44px;height:44px;bottom:-8px;right:-8px;transform:scale(-1)"><use href="#coin-cal"/></svg>
+        <h4>Décembre 2026</h4>
+        <div class="grille" id="grille"></div>
+      </div>
+      <a class="ajout" id="ajout" href="#" download="mariage-mounirou-fatou-kine.ics">Ajouter au calendrier</a>
+      <svg class="acanthe" viewBox="0 0 300 80" aria-hidden="true"><use href="#acanthe"/></svg>
+    </div>
+  </section>
+
+  <section class="sec lieux-sec" aria-labelledby="t-lieu">
+    <div class="col reveal">
+      <h2 class="titre" id="t-lieu">Lieux de la fête</h2>
+      <ul class="lieux">
+        <li><small>Samedi 12 décembre · L'union</small><b>Mosquée de Fahu</b></li>
+        <li><small>Dimanche 13 décembre · Le yéndu</small><b>Randoulène Nord</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec livre" aria-labelledby="t-livre" style="padding-top:44px">
+    <div class="col reveal">
+      <h2 class="titre" id="t-livre">Livre d'or</h2>
+      <div class="formulaire">
+        <img class="deco" src="assets/fleurs.jpg" alt="">
+        <form id="form-voeu" novalidate>
+          <label class="pot" for="nom">Votre nom</label>
+          <input id="nom" name="nom" maxlength="60" autocomplete="name" placeholder="Entrez votre nom*" required>
+          <label class="pot" for="texte">Vos vœux</label>
+          <textarea id="texte" name="texte" maxlength="600" placeholder="Entrez vos vœux*" required></textarea>
+          <input class="pot" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="actions">
+            <button class="voeu-idee" id="idee" type="button" aria-label="Proposer un vœu" title="Proposer un vœu">✎</button>
+            <button class="btn" type="submit">ENVOYER UN VŒU</button>
+          </div>
+          <p class="message" id="msg" role="status"></p>
+        </form>
+      </div>
+      <ul class="voeux" id="voeux"><li class="vide">Pas encore de vœux. Soyez le premier !</li></ul>
+    </div>
+  </section>
+
+  <footer class="sec fin" style="padding-bottom:70px">
+    <img class="deco" src="assets/fleurs.jpg" alt="">
+    <div class="col reveal">
+      <p>En ces jours où nos chemins s'unissent par la grâce d'Allah, votre présence à nos côtés rend ce moment encore plus précieux. Merci de partager avec nous la joie et la bénédiction de notre union.</p>
+      <p class="sign">Avec toute notre gratitude,<br>Mounirou &amp; Fatou Kiné 🤍</p>
+      <a class="partage" id="wa" href="#" target="_blank" rel="noopener">Partager l'invitation sur WhatsApp</a>
+    </div>
+  </footer>
+</main>
+
+<audio id="audio" src="assets/recitation.mp3" preload="auto" loop></audio>
+<button class="btn-son" id="btn-son" type="button" aria-pressed="false" aria-label="Activer le son" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor" fill-opacity=".12"/>
+    <path class="onde" d="M15.5 9a4 4 0 0 1 0 6"/><path class="onde" d="M18 6.5a7.5 7.5 0 0 1 0 11"/>
+  </svg>
+</button>
+
+<script>
+{
+  const $ = (s) => document.querySelector(s);
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const et = $('#etincelles');
+  if (!reduit) for (let i = 0; i < 16; i++) {
+    const p = document.createElement('i'), t = 3 + Math.random() * 4;
+    p.style.cssText = 'left:' + Math.random() * 100 + '%;width:' + t + 'px;height:' + t + 'px;animation-duration:' + (7 + Math.random() * 8) + 's;animation-delay:' + (-Math.random() * 12) + 's';
+    et.appendChild(p);
+  }
+  const audio = $('#audio'), btnSon = $('#btn-son');
+  function majSon(actif) { btnSon.setAttribute('aria-pressed', String(actif)); btnSon.setAttribute('aria-label', actif ? 'Couper le son' : 'Activer le son'); }
+  function jouer() {
+    audio.volume = 0;
+    const lecture = audio.play();
+    let v = 0;
+    const montee = setInterval(() => { v = Math.min(1, v + .05); audio.volume = v; if (v >= 1) clearInterval(montee); }, 80);
+    return lecture || Promise.resolve();
+  }
+  btnSon.addEventListener('click', () => {
+    if (audio.paused) jouer().then(() => majSon(true)).catch(() => majSon(false));
+    else { audio.pause(); majSon(false); }
+  });
+  $('#ouvrir').addEventListener('click', () => {
+    jouer().then(() => majSon(true)).catch(() => majSon(false));
+    btnSon.hidden = false;
+    $('#ouverture').classList.add('ouvert'); document.body.classList.remove('ferme'); window.scrollTo(0, 0);
+  });
+
+  const obsReveal = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('vu'); obsReveal.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach((el) => obsReveal.observe(el));
+
+  /* Galerie en éventail */
+  const ev = $('#eventail'), puces = $('#puces');
+  const cartes = [...ev.querySelectorAll('figure')];
+  let n = 0, repos = 0, x0 = null;
+  puces.innerHTML = cartes.map((_, i) => '<button type="button" aria-label="Photo ' + (i + 1) + '"></button>').join('');
+  const montrer = (i) => {
+    n = (i + cartes.length) % cartes.length;
+    cartes.forEach((c, k) => {
+      const d = (k - n + cartes.length) % cartes.length;
+      c.className = d === 0 ? 'actif' : d === 1 ? 'ap' : d === cartes.length - 1 ? 'av' : '';
+    });
+    [...puces.children].forEach((b, k) => b.classList.toggle('actif', k === n));
+  };
+  [...puces.children].forEach((b, k) => b.addEventListener('click', () => { montrer(k); repos = Date.now(); }));
+  ev.addEventListener('pointerdown', (e) => { x0 = e.clientX; });
+  ev.addEventListener('pointerup', (e) => { if (x0 === null) return; const dx = e.clientX - x0; if (Math.abs(dx) > 30) { montrer(n + (dx < 0 ? 1 : -1)); repos = Date.now(); } x0 = null; });
+  ev.tabIndex = 0;
+  ev.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') montrer(n + 1); if (e.key === 'ArrowLeft') montrer(n - 1); });
+  montrer(0);
+  if (!reduit) setInterval(() => { if (Date.now() - repos > 5000 && !document.hidden && !document.body.classList.contains('ferme')) montrer(n + 1); }, 3500);
+
+  /* Calendrier : décembre 2026 commence un mardi */
+  let g = ['Lu', 'Ma', 'Me', 'Je', 'Ve', 'Sa', 'Di'].map((j) => '<b>' + j + '</b>').join('') + '<span></span>';
+  for (let d = 1; d <= 31; d++) g += '<span' + (d === 12 || d === 13 ? ' class="fete"' : '') + '>' + d + '</span>';
+  $('#grille').innerHTML = g;
+
+  /* Ajouter au calendrier (fichier .ics) */
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Mariage//FR',
+    'BEGIN:VEVENT', 'UID:union-mfk-20261212', 'DTSTAMP:20261129T000000Z', 'DTSTART;VALUE=DATE:20261212', 'DTEND;VALUE=DATE:20261213', 'SUMMARY:Union de Mounirou & Fatou Kiné', 'LOCATION:Mosquée de Fahu', 'END:VEVENT',
+    'BEGIN:VEVENT', 'UID:yendu-mfk-20261213', 'DTSTAMP:20261129T000000Z', 'DTSTART:20261213T120000Z', 'DTEND:20261213T200000Z', 'SUMMARY:Yéndu – Mariage de Mounirou & Fatou Kiné', 'LOCATION:Randoulène Nord', 'END:VEVENT',
+    'END:VCALENDAR'].join('\r\n');
+  $('#ajout').href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+
+  const lienSite = location.hostname.endsWith('pages.dev') ? location.origin : location.href.split('#')[0];
+  $('#wa').href = 'https://wa.me/?text=' + encodeURIComponent("Salam aleykoum ! Mounirou & Fatou Kiné vous invitent à célébrer leur mariage, incha'Allah :\n• samedi 12 décembre : l'union à la mosquée de Fahu\n• dimanche 13 décembre : le yéndu à Randoulène Nord, dès 12 h\nDécouvrez l'invitation : " + lienSite);
+
+  /* Livre d'or */
+  const form = $('#form-voeu'), liste = $('#voeux'), msg = $('#msg');
+  const idees = ["Heureux ménage ! Qu'Allah bénisse votre union et vous accorde une vie pleine d'amour et de baraka.", 'Yalna seuy bi barkeel, ngeen am ndiaboot gu barkeel. Félicitations !', 'Toutes mes félicitations aux mariés ! Que du bonheur, de la complicité et de la paix dans votre foyer.'];
+  let ki = 0;
+  $('#idee').addEventListener('click', () => { form.texte.value = idees[ki++ % idees.length]; form.texte.focus(); });
+  const enLigne = location.hostname.endsWith('pages.dev');
+  const echap = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const quand = (iso) => { try { const d = new Date(iso); return d.toLocaleDateString('fr-FR') + ' ' + d.toLocaleTimeString('fr-FR'); } catch (e) { return ''; } };
+  const afficher = (v) => {
+    liste.innerHTML = v.length ? v.map((x) => '<li><div class="tete"><strong>' + echap(x.nom) + '</strong><time>' + echap(quand(x.date)) + '</time></div><p>' + echap(x.texte) + '</p></li>').join('') : '<li class="vide">Pas encore de vœux. Soyez le premier !</li>';
+  };
+  const local = () => { try { return JSON.parse(localStorage.getItem('voeux-mfk') || '[]'); } catch (e) { return []; } };
+  if (enLigne) fetch('/api/voeux').then((r) => r.ok ? r.json() : []).then(afficher).catch(() => {});
+  else afficher(local());
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = { nom: form.nom.value.trim(), texte: form.texte.value.trim(), site: form.site.value };
+    if (!d.nom || !d.texte) { msg.textContent = 'Indiquez votre nom et votre vœu.'; return; }
+    msg.textContent = 'Envoi de votre vœu…';
+    try {
+      if (enLigne) {
+        const r = await fetch('/api/voeux', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) });
+        const j = await r.json();
+        if (!r.ok) { msg.textContent = j.erreur || "Le vœu n'a pas pu être envoyé."; return; }
+        afficher(await (await fetch('/api/voeux')).json());
+      } else {
+        const v = [{ nom: d.nom, texte: d.texte, date: new Date().toISOString() }, ...local()];
+        try { localStorage.setItem('voeux-mfk', JSON.stringify(v)); } catch (err) {}
+        afficher(v);
+      }
+      form.reset(); msg.textContent = 'Merci pour votre vœu 🤍';
+    } catch (err) { msg.textContent = "Le vœu n'a pas pu être envoyé. Réessayez."; }
+  });
+}
+</script>
+</body>
+</html>
